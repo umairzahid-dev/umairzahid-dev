@@ -6,7 +6,7 @@
 
 # Umair Zahid
 
-### Data Science | Machine Learning | Python Development
+### AI/ML | Agentic AI | Data Science
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Data+Science+%26+Analytics;Machine+Learning+%26+Deep+Learning;Natural+Language+Processing;Exploring+LLMs+%26+Agentic+AI;Building+Practical+AI+Applications)](https://git.io/typing-svg)
 
