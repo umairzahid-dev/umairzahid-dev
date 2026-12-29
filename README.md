@@ -1,7 +1,10 @@
 
 <div align="center">
 
-<img src="./Midnight%20Coding%20Workspace%20Animation.gif" width="100%" alt="Midnight Coding Workspace"/>
+
+<img src="coding-at-night.png" width="100%" alt="Late-night coding workspace focused on Data Science and Artificial Intelligence"/>
+
+
 <br/>
 
 # Umair Zahid
