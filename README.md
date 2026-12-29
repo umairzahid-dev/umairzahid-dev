@@ -1,19 +1,19 @@
+
 <div align="center">
 
-<img src="coding-at-night.png" width="100%" alt="Late-night coding workspace focused on Data Science and Artificial Intelligence"/>
+<img src="coding-at-night.gif" width="100%" alt="Late-night coding workspace"/>
 
 <br/>
-
 
 # Umair Zahid
 
-### AI/ML | Agentic AI | Data Science
+### AI Engineering | Agentic AI | Software Development
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Data+Science+%26+Analytics;Machine+Learning+%26+Deep+Learning;Natural+Language+Processing;Exploring+LLMs+%26+Agentic+AI;Building+Practical+AI+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Applications;LLMs+%26+Agentic+AI;AI+Agents+%26+Multi-Agent+Systems;Python+%26+Backend+Development;Machine+Learning+%26+Deep+Learning)](https://git.io/typing-svg)
 
 <br/>
 
-<a href="https://www.linkedin.com/in/umair-zahid-b23444252/">
+<a href="https://www.linkedin.com/in/umairzahid01/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:uzahid919@gmail.com">
@@ -29,13 +29,13 @@
 
 ## About Me
 
-I'm a Computer Science student interested in **Data Science, Machine Learning, and Artificial Intelligence**. I enjoy working with data, experimenting with machine learning techniques, and developing practical applications that solve real-world problems.
+I'm a Computer Science student focused on **Artificial Intelligence, Agentic AI, and Software Development**. My work revolves around building practical applications that combine AI capabilities with backend development and modern technologies.
 
-My experience through hands-on projects includes exploratory data analysis, data preprocessing, model training and evaluation, recommendation systems, and deep learning-based image classification.
+I have hands-on experience with Python, machine learning, data processing, and developing AI-powered applications. My project work includes recommendation systems, computer vision, automated ML workflows, and working AI voice agents.
 
-I'm also exploring **Natural Language Processing (NLP), Transformers, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents** to expand my understanding of modern AI systems.
+Currently, I'm focused on **Large Language Models (LLMs), AI Agents, Multi-Agent Systems, and modern AI application development**, working with technologies such as LangChain, LangGraph, MCP, and FastAPI.
 
-My approach is simple: learn the concepts, implement them through projects, and continuously improve the solution.
+I believe in understanding the fundamentals, building functional solutions, and continuously improving through practical implementation.
 
 ---
 
@@ -45,6 +45,7 @@ My approach is simple: learn the concepts, implement them through projects, and 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Data Science & Machine Learning
 
@@ -54,20 +55,24 @@ My approach is simple: learn the concepts, implement them through projects, and 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-**Core concepts:** Exploratory Data Analysis, Data Preprocessing, Feature Engineering, Model Evaluation, Classification, Regression, TF-IDF, Cosine Similarity, Recommendation Systems, Computer Vision.
+**Core concepts:** Exploratory Data Analysis, Data Preprocessing, Feature Engineering, Supervised Learning, Model Evaluation, Classification, Regression, TF-IDF, Cosine Similarity, Recommendation Systems, Computer Vision.
 
-### AI & NLP
+### AI & Agentic AI
 
-![NLP](https://img.shields.io/badge/Natural_Language_Processing-6741D9?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-20232A?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-2563EB?style=flat-square)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-6741D9?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-0F766E?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
 
 ### Development & Tools
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
@@ -80,11 +85,11 @@ My approach is simple: learn the concepts, implement them through projects, and 
 
 ### CineMatch AI — Movie Recommendation System
 
-A content-based recommendation system that identifies movies similar to a user's selection using textual features and similarity scoring.
+A content-based movie recommendation system that suggests similar movies using textual features and similarity scoring.
 
 - TF-IDF vectorization and cosine similarity
 - MovieLens dataset and TMDB API integration
-- Movie recommendations with poster and metadata display
+- Movie recommendations with posters and metadata
 - Streamlit-based user interface
 
 ### Plant Disease Detection
@@ -96,31 +101,35 @@ A deep learning application that classifies plant leaf images into healthy or di
 - 16-class PlantVillage dataset
 - Streamlit interface and FastAPI prediction endpoint
 
-### SmartHire AI — Resume Screening
+### ML AutoPilot — Automated Machine Learning
 
-An AI-assisted resume screening project designed to compare candidate resumes against job descriptions.
+An automated ML application designed to streamline the machine learning workflow from dataset upload to model evaluation.
 
-- Text extraction and preprocessing
-- TF-IDF-based text representation
-- Cosine similarity for relevance scoring
-- Candidate ranking based on resume-job description similarity
+- Dataset profiling and exploratory data analysis
+- Data preprocessing and feature engineering
+- Automatic task detection and model comparison
+- Model evaluation, SHAP-based explainability, and model export
+
+### Voice Complaint Desk — AI Voice Agent
+
+A working AI-powered voice agent project focused on automating complaint-handling workflows.
+
+- AI agent development
+- Voice-based interaction workflow
+- Practical implementation of agent-based applications
 
 ---
 
 ## Currently Exploring
 
-- Transformers and modern NLP architectures
-- Large Language Models and Generative AI
-- Retrieval-Augmented Generation (RAG)
-- LangChain and AI Agents
-- End-to-end AI application development
-- Intelligent systems and AI product development
-
-
+- Advanced AI Agents and Multi-Agent Systems
+- LangGraph and LangChain workflows
+- Model Context Protocol (MCP)
+- LLM Applications and Retrieval-Augmented Generation (RAG)
+- Context Engineering and Prompt Engineering
+- Building practical, end-to-end AI applications
 
 ---
-<!-- 
-
 
 ## GitHub Statistics
 
@@ -144,11 +153,18 @@ An AI-assisted resume screening project designed to compare candidate resumes ag
     </tr>
   </table>
 </div>
--->
+
 ---
 
+## Certifications
 
-## Certification
+### Python for AI
+
+**AshreiTech Academy, NASTP Karachi**
+
+- Python for AI Development
+- AI Agents and Agentic AI Development
+- LangChain and LangGraph
 
 ### Applied Data Science & Machine Learning Certification
 
