@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img src="coding-at-night.gif" width="100%" alt="Late-night coding workspace"/>
-
+<img src="./Midnight%20Coding%20Workspace%20Animation.gif" width="100%" alt="Midnight Coding Workspace"/>
 <br/>
 
 # Umair Zahid
