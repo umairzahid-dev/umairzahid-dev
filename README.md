@@ -2,7 +2,7 @@
 <div align="center">
 
 
-<img src="coding-at-night.png" width="100%" alt="Late-night coding workspace focused on Data Science and Artificial Intelligence"/>
+<img src="coding-at-night1.png" width="100%" alt="Late-night coding workspace focused on Data Science and Artificial Intelligence"/>
 
 
 <br/>
