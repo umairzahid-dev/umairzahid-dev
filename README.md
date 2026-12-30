@@ -1,29 +1,33 @@
 
 <div align="center">
 
-
-<img src="coding-at-night1.png" width="100%" alt="Late-night coding workspace focused on Data Science and Artificial Intelligence"/>
-
+<img src="./coding-at-night1.png" width="900" alt="Late-night coding workspace"/>
 
 <br/>
 
-# Umair Zahid
+# UMAIR ZAHID
 
-### AI Engineering | Agentic AI | Software Development
+### AI Engineering · Agentic AI · Software Development
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Applications;LLMs+%26+Agentic+AI;AI+Agents+%26+Multi-Agent+Systems;Python+%26+Backend+Development;Machine+Learning+%26+Deep+Learning)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;LLMs+%26+Agentic+AI;AI+Agents+%26+Multi-Agent+Systems;Python+%26+Backend+Development" alt="Typing SVG"/>
 
 <br/>
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/umairzahid01/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+&nbsp;
 <a href="mailto:uzahid919@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://github.com/umairzahid-dev">
-<img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+
+</div>
+
+<br/>
+
+<!-- <img src="https://komarev.com/ghpvc/?username=umairzahid-dev&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views"/> -->
 
 </div>
 
@@ -31,150 +35,147 @@
 
 ## About Me
 
-I'm a Computer Science student focused on **Artificial Intelligence, Agentic AI, and Software Development**. My work revolves around building practical applications that combine AI capabilities with backend development and modern technologies.
+Computer Science student focused on **Artificial Intelligence, Agentic AI, and Software Development**.
 
-I have hands-on experience with Python, machine learning, data processing, and developing AI-powered applications. My project work includes recommendation systems, computer vision, automated ML workflows, and working AI voice agents.
+I work on practical applications combining AI capabilities, machine learning, and backend technologies. My project experience includes recommendation systems, computer vision, automated ML workflows, and working AI voice agents.
 
-Currently, I'm focused on **Large Language Models (LLMs), AI Agents, Multi-Agent Systems, and modern AI application development**, working with technologies such as LangChain, LangGraph, MCP, and FastAPI.
+Currently focused on **LLM applications, AI Agents, Multi-Agent Systems, and modern AI application development**, using technologies such as LangChain, LangGraph, MCP, and FastAPI.
 
-I believe in understanding the fundamentals, building functional solutions, and continuously improving through practical implementation.
+My approach is simple: understand the fundamentals, build functional solutions, and improve through implementation.
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,postgres,mysql&theme=dark" alt="Python, TypeScript, PostgreSQL and MySQL"/>
+</p>
 
-### Data Science & Machine Learning
+**AI, LLMs & Agentic Development**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Large_Language_Models-20232A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi--Agent_Systems-6741D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge"/>
+</p>
 
-**Core concepts:** Exploratory Data Analysis, Data Preprocessing, Feature Engineering, Supervised Learning, Model Evaluation, Classification, Regression, TF-IDF, Cosine Similarity, Recommendation Systems, Computer Vision.
+**Machine Learning & Data Science**
 
-### AI & Agentic AI
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="TensorFlow and Scikit-learn"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+</p>
 
-![LLMs](https://img.shields.io/badge/LLMs-20232A?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-2563EB?style=flat-square)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-6741D9?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-0F766E?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+**Backend & Development Tools**
 
-### Development & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,git,github,vscode,jupyter&theme=dark" alt="Development tools"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+</p>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+**Core Concepts**
+
+`EDA` · `Data Preprocessing` · `Feature Engineering` · `Supervised Learning` · `Model Evaluation` · `TF-IDF` · `Cosine Similarity` · `Computer Vision` · `REST APIs`
 
 ---
 
 ## Featured Projects
 
-### CineMatch AI — Movie Recommendation System
+### 01. CineMatch AI
+**Movie Recommendation System**
 
-A content-based movie recommendation system that suggests similar movies using textual features and similarity scoring.
+Content-based recommendation system that suggests similar movies using textual features and similarity scoring.
 
 - TF-IDF vectorization and cosine similarity
 - MovieLens dataset and TMDB API integration
 - Movie recommendations with posters and metadata
-- Streamlit-based user interface
+- Streamlit-based interface
 
-### Plant Disease Detection
+### 02. Plant Disease Detection
+**Deep Learning · Computer Vision**
 
-A deep learning application that classifies plant leaf images into healthy or disease-specific categories.
+Image classification application for identifying plant diseases from leaf images.
 
 - MobileNetV2 transfer learning
 - TensorFlow-based image classification
 - 16-class PlantVillage dataset
 - Streamlit interface and FastAPI prediction endpoint
 
-### ML AutoPilot — Automated Machine Learning
+### 03. ML AutoPilot
+**Automated Machine Learning**
 
-An automated ML application designed to streamline the machine learning workflow from dataset upload to model evaluation.
+An automated ML workflow designed to simplify dataset analysis, model training, and evaluation.
 
 - Dataset profiling and exploratory data analysis
 - Data preprocessing and feature engineering
 - Automatic task detection and model comparison
-- Model evaluation, SHAP-based explainability, and model export
+- Model evaluation and SHAP explainability
+- Trained model export
 
-### Voice Complaint Desk — AI Voice Agent
+### 04. Voice Complaint Desk
+**AI Voice Agent**
 
-A working AI-powered voice agent project focused on automating complaint-handling workflows.
+A working AI-powered voice agent designed to automate complaint-handling workflows.
 
 - AI agent development
 - Voice-based interaction workflow
-- Practical implementation of agent-based applications
+- Agent-based application implementation
 
 ---
 
-## Currently Exploring
 
-- Advanced AI Agents and Multi-Agent Systems
-- LangGraph and LangChain workflows
-- Model Context Protocol (MCP)
-- LLM Applications and Retrieval-Augmented Generation (RAG)
-- Context Engineering and Prompt Engineering
-- Building practical, end-to-end AI applications
-
----
-
-## GitHub Statistics
+## GitHub Analytics
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center" valign="middle">
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=umairzahid-dev&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&hide=issues,contribs,prs&rank_icon=github"
-          alt="GitHub Overview and Rank"
-          width="100%"
-        />
-      </td>
-      <td width="50%" align="center" valign="middle">
-        <img
-          src="https://streak-stats.demolab.com/?user=umairzahid-dev&theme=tokyonight&hide_border=true"
-          alt="GitHub Contribution Streak"
-          width="100%"
-        />
-      </td>
-    </tr>
-  </table>
+
+<img
+  src="https://streak-stats.demolab.com?user=umairzahid-dev&theme=tokyonight&hide_border=true&card_width=600"
+  width="600"
+  alt="GitHub Contribution Streak"
+/>
+
 </div>
 
 ---
 
-## Certifications
+## Certifications & Training
 
-### Python for AI
-
-**AshreiTech Academy, NASTP Karachi**
+**Python for AI — AshreiTech Academy, NASTP Karachi**
 
 - Python for AI Development
 - AI Agents and Agentic AI Development
 - LangChain and LangGraph
 
-### Applied Data Science & Machine Learning Certification
-
-**Techma Zone**
+**Applied Data Science & Machine Learning — Techma Zone**
 
 - Data Science Fundamentals
 - Machine Learning Fundamentals
 - Data Analysis & Visualization
+
+---
+
+## Services
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI_Agent_Development-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM_&_RAG_Applications-6741D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Chatbot_Development-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Python_Backend_&_APIs-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Workflow_Automation-2563EB?style=for-the-badge" />
+
+</div>
 
 ---
 
@@ -184,6 +185,8 @@ A working AI-powered voice agent project focused on automating complaint-handlin
 
 *Learn continuously. Build thoughtfully. Solve real-world problems.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=90&section=footer" width="100%" alt="Decorative footer"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
